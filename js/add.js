@@ -1,4 +1,4 @@
-const url = "http://localhost:3000/api/experiences";
+const url = "https://backend-labb3.onrender.com/api/experiences";
 
 const form = document.getElementById("experience-form");
 const message = document.getElementById("message");

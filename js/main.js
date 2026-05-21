@@ -1,4 +1,4 @@
-const url = "http://localhost:3000/api/experiences";
+const url = "https://backend-labb3.onrender.com/api/experiences";
 const experienceList = document.getElementById("experience-list");
 
 async function getExperiences() {
