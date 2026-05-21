@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Lägg till arbetserfarenhet</title>
+</head>
+<body>
+    <h1>Lägg till arbetserfarenhet</h1>
+
+    <nav>
+        <a href="index.html">Start</a>
+        <a href="add.html">Lägg till</a>
+        <a href="about.html">Om webbplatsen</a>
+    </nav>
+
+    <p id="message"></p>
+
+    <form id="experience-form">
+        <label for="companyname">Företag:</label>
+        <input type="text" id="companyname">
+
+        <label for="jobtitle">Jobbtitel:</label>
+        <input type="text" id="jobtitle">
+
+        <label for="location">Plats:</label>
+        <input type="text" id="location">
+
+        <label for="startdate">Startdatum:</label>
+        <input type="text" id="startdate">
+
+        <label for="enddate">Slutdatum:</label>
+        <input type="text" id="enddate">
+
+        <label for="description">Beskrivning:</label>
+        <textarea id="description"></textarea>
+
+        <button type="submit">Lägg till</button>
+    </form>
+
+    <script src="js/add.js"></script>
+</body>
+</html>
